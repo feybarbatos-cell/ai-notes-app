@@ -1,0 +1,83 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6f8;
+  color: #1f2430;
+}
+.app { display: flex; min-height: 100vh; }
+.sidebar {
+  width: 300px;
+  background: #fff;
+  border-right: 1px solid #dde0e6;
+  padding: 16px;
+}
+.sidebar-head { display: flex; justify-content: space-between; align-items: center; }
+.sidebar h1 { font-size: 20px; margin: 0; }
+.note-list { list-style: none; padding: 0; margin: 16px 0 0; }
+.note-list li {
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.note-list li:hover { background: #f0f2f6; }
+.note-list li.active { background: #e3ebff; }
+.main { flex: 1; padding: 24px; max-width: 800px; }
+.card {
+  background: #fff;
+  border: 1px solid #dde0e6;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.card h2 { margin: 0; }
+.content { white-space: pre-wrap; line-height: 1.5; margin: 0; }
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c5cad3;
+  border-radius: 6px;
+  font: inherit;
+}
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+button {
+  padding: 8px 14px;
+  border: 1px solid #c5cad3;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+button:disabled { opacity: 0.6; cursor: wait; }
+button.primary { background: #2f5bea; border-color: #2f5bea; color: #fff; }
+button.danger { color: #c0392b; border-color: #e0b4ae; }
+.muted { color: #6b7280; font-size: 13px; }
+.error {
+  background: #fdecea;
+  color: #b3261e;
+  border: 1px solid #f3c1bc;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+.ai-box {
+  background: #f3f6ff;
+  border: 1px solid #d5defa;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+.ai-box p { margin: 6px 0 0; }
+.tag {
+  display: inline-block;
+  background: #e3ebff;
+  border-radius: 12px;
+  padding: 2px 10px;
+  margin: 0 6px 6px 0;
+  font-size: 13px;
+}
+hr { border: none; border-top: 1px solid #e5e7ec; width: 100%; }
